@@ -2802,14 +2802,13 @@ server {
 
 #
 #
-# workspace-00004125.mazeed.cloud proxies the frontend to the integrations Amplify upstream (amplify_integrations_host), same as integrations-001.mazeed.cloud.
-#
+# integrations-003.mazeed.cloud proxies the frontend to the integrations Amplify upstream (amplify_integrations_host), same as integrations-001.mazeed.cloud.
 #
 #
 #
 server {
 	listen 443 http2 ssl;
-	server_name workspace-00004125.mazeed.cloud;
+	server_name integrations-003.mazeed.cloud;
 
 	ssl_certificate {{ nginx_directory }}/hosts/*.{{ domain }}/fullchain.pem;
 	ssl_certificate_key {{ nginx_directory }}/hosts/*.{{ domain }}/privkey.pem;
